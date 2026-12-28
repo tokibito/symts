@@ -19,7 +19,7 @@ npm には未公開です。GitHub から直接インストールできます。
 npm install github:tokibito/symts
 ```
 
-ブラウザ用の計算ノートを試すには、リポジトリを取得して次を実行し、`http://localhost:8080/` を開きます。
+ブラウザ用の計算ノートは <https://tokibito.github.io/symts/> で試せます。手元で動かすには、リポジトリを取得して次を実行し、`http://localhost:8080/` を開きます。
 
 ```bash
 npm ci
