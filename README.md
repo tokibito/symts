@@ -13,10 +13,8 @@ String(evaluate('limit((1 + 1/x)**x, x, oo)')); // E
 
 ## 使い始める
 
-npm には未公開です。GitHub から直接インストールできます。
-
 ```bash
-npm install github:tokibito/symts
+npm install symts
 ```
 
 ブラウザ用の計算ノートは <https://tokibito.github.io/symts/> で試せます。手元で動かすには、リポジトリを取得して次を実行し、`http://localhost:8080/` を開きます。
